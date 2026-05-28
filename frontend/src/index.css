@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  @font-face {
+    font-family: "Clash Display";
+    src: url("./assets/fonts/ClashDisplay-Extralight.otf") format("opentype");
+    font-display: swap;
+    font-weight: 200;
+  }
+
+  @font-face {
+    font-family: "Clash Display";
+    src: url("./assets/fonts/ClashDisplay-Light.otf") format("opentype");
+    font-display: swap;
+    font-weight: 300;
+  }
+
+  @font-face {
+    font-family: "Clash Display";
+    src: url("./assets/fonts/ClashDisplay-Regular.otf") format("opentype");
+    font-display: swap;
+    font-weight: 400;
+  }
+
+  @font-face {
+    font-family: "Clash Display";
+    src: url("./assets/fonts/ClashDisplay-Medium.otf") format("opentype");
+    font-display: swap;
+    font-weight: 500;
+  }
+
+  @font-face {
+    font-family: "Clash Display";
+    src: url("./assets/fonts/ClashDisplay-Semibold.otf") format("opentype");
+    font-display: swap;
+    font-weight: 600;
+  }
+
+  @font-face {
+    font-family: "Clash Display";
+    src: url("./assets/fonts/ClashDisplay-Bold.otf") format("opentype");
+    font-display: swap;
+    font-weight: 700;
+  }
+
+  :root {
+    color-scheme: dark;
+    font-family: "Clash Display", ui-sans-serif, system-ui, sans-serif;
+  }
+
+  html {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+    overscroll-behavior-x: none;
+    scroll-behavior: smooth;
+    scroll-padding-top: 86px;
+  }
+
+  body {
+    margin: 0;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+    overscroll-behavior-x: none;
+    background: #000000;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: geometricPrecision;
+  }
+
+  #root {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  button {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  input[type="number"]::-webkit-outer-spin-button,
+  input[type="number"]::-webkit-inner-spin-button {
+    margin: 0;
+    -webkit-appearance: none;
+  }
+
+  input[type="number"] {
+    -moz-appearance: textfield;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-sticky-layer,
+  .hero-parallax-copy,
+  .hero-scroll-panel {
+    backface-visibility: hidden;
+    transform: translate3d(0, 0, 0);
+    will-change: transform;
+  }
+
+  .hero-parallax-copy {
+    opacity: var(--hero-copy-opacity, 1);
+    transform: translate3d(0, var(--hero-copy-y, 0), 0);
+  }
+}
+
+@layer utilities {
+  .bracket-scrollbar::-webkit-scrollbar {
+    height: 10px;
+  }
+
+  .bracket-scrollbar::-webkit-scrollbar-thumb {
+    background: #263244;
+    border-radius: 999px;
+  }
+}
